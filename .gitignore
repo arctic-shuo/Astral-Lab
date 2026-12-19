@@ -15,6 +15,7 @@
 *.tmp
 *.psd
 *.mp3
+!media/we-never.mp3
 !media/afterglow.mp3
 !media/divine.mp3
 !media/freedom.mp3

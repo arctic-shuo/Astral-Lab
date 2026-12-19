@@ -42,6 +42,6 @@
 - 首页及精选影像的原始来源、处理团队与尺寸见[精选影像署名](licenses/Featured-images.md)。[任务影像记录](licenses/nasa-archive.txt)与[太阳系观测图记录](licenses/nasa-planets.txt)列出相关图片来源。请核对 [NASA 媒体指南](https://www.nasa.gov/nasa-brand-center/images-and-media/)和 [JPL 图片使用政策](https://www.jpl.nasa.gov/jpl-image-use-policy/)，尤其留意合作机构及第三方摄影版权。
 - 部分行星、地球昼夜与云层纹理来自 [Solar System Scope / INOVE](https://www.solarsystemscope.com/textures/)，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 使用，经过缩放、接缝处理或格式转换。[上游贴图清单](https://github.com/sanyanla/planet/blob/de4588d4644b00824d241a974d97f3ccad3e5d74/integrations/solar-system-atlas/src/data/images.generated.ts)与[本项目资源记录](licenses/credits.txt)列出更多来源。其他卫星图、拼接图与底图的条件以各原始来源为准。
 - 站内收录的文字引述、人物材料和图片各有来源。引文附有出处或归属提示，请保留相应说明。
-- 本发布目录中的四首配乐为 Afterglow、Divine、Freedom 和 Fate。[项目音频说明](licenses/credits.txt)记录了其生成方式。本说明未单独授权再分发音频。
+- 首页配乐为 [We Never](media/we-never.mp3)，另有 Afterglow、Divine、Freedom 和 Fate 四首程序生成的配乐。详见[项目音频说明](licenses/credits.txt)。本说明未授予音频再分发许可。
 
 使用这些资料不表示相关作者、机构或任务对星穹有任何隶属、合作或背书关系。

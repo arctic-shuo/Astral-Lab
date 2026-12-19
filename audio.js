@@ -1,6 +1,6 @@
 'use strict'
-const song=$('song'),music=$('player'),playlist=$('soundtrack'),personal=song.dataset.private==='1'
-const tracks={auto:'跟随场景',...(personal?{'we-never':'We Never'}:{}),afterglow:'余晖 · Afterglow',divine:'上帝 · Divine',freedom:'自由 · Freedom',fate:'命运 · Fate'}
+const song=$('song'),music=$('player'),playlist=$('soundtrack')
+const tracks={auto:'跟随场景','we-never':'We Never',afterglow:'余晖 · Afterglow',divine:'上帝 · Divine',freedom:'自由 · Freedom',fate:'命运 · Fate'}
 let trackURL='',modeMusic='auto',currentSong='',sceneSong='',fadeID=0,armed=readSetting('sound','yes')!=='no'
 const bookmarks=new Map()
 for(let [k,v] of Object.entries(tracks))playlist.add(new Option(v,k))
@@ -67,7 +67,7 @@ function scoreFor(r,id){
  const k=r==='solar'||r==='orbitlab'?({0:'divine',3:'freedom',6:'fate',8:'freedom'})[id]:
   r==='gravity'||r==='star'?'fate':r==='view'?({pillars:'divine',crab:'fate',deep:'divine',cart:'freedom',horse:'freedom'})[id]:
   r==='atlas'?({nebula:'divine',cosmos:'divine',local:'freedom',galaxy:'fate',orbits:'freedom'})[id]:null
- sceneSong=k||(r==='gallery'||r==='home'||!sceneSong?(personal?'we-never':'afterglow'):sceneSong)
+ sceneSong=k||(r==='gallery'||r==='home'||!sceneSong?'we-never':sceneSong)
  playScene()
 }
 song.onplay=song.onpause=soundState

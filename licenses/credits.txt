@@ -29,7 +29,7 @@ https://science.nasa.gov/solar-system/comets/1p-halley/
 https://science.nasa.gov/solar-system/comets/c-1995-o1-hale-bopp/
 
 Audio
-Afterglow, Divine, Freedom and Fate are procedural instrumentals created for this project. Third-party recordings and user-selected local tracks are not included in the public release. No third-party licenses are granted by this notice.
+Afterglow, Divine, Freedom and Fate are procedural instrumentals created for this project. The public site also includes We Never (media/we-never.mp3) as its opening track. Audio files chosen by visitors stay on their devices. This notice grants no license to redistribute recordings.
 
 Solar and Earth editions
 Solar System Atlas, ESSELANO / Quincy. and contributors. Based on the MIT source distributed by sanyanla/planet, revision de4588d4644b00824d241a974d97f3ccad3e5d74. See atlas.txt. The solar scene, archives, event data, quotations, source links, narrative essays and orbital utilities were adapted from integrations/solar-system-atlas. The oceans, climate and species pages use selected dossiers and science reading from src/data in the same repository. Astral Lab changes include a local asset loader and worker, a new sky and interactive parallax, illumination and camera changes, an observation guide, original text, biographies and a linked history index. The independent ocean viewer uses approximate paths and idealized pressure. Neither ocean nor space records provide live telemetry.
