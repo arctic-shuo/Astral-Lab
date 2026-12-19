@@ -1,0 +1,6 @@
+NOAA / NCEP Global Forecast System via NSF Unidata NCSS
+Valid 2026-10-03 09:00 UTC. Archived model fields only, no live updates.
+Prepared by sanyanla/planet (MIT). Grid and source metadata verified against the asset manifest.
+Local conversion to fixed point, south to north rows. 10 m U and V wind to 0.01 m/s, precipitation rate to 0.001 mm/h, cloud fraction to 0.001. Wind trails are illustrative.
+https://tds.scigw.unidata.ucar.edu/thredds/ncss/grid/grib/NCEP/GFS/Global_0p25deg/Best?var=u-component_of_wind_height_above_ground&var=v-component_of_wind_height_above_ground&var=Precipitation_rate_surface&var=Total_cloud_cover_entire_atmosphere&north=90&south=-90&west=0&east=360&horizStride=1&time=present&vertCoord=10&accept=netcdf3
+https://www.ncei.noaa.gov/products/weather-climate-models/global-forecast

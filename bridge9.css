@@ -1,0 +1,58 @@
+.map9 #grain9{pointer-events:none;inset:-5%;width:110%;height:110%;mix-blend-mode:screen;transform:translate3d(calc(var(--mx,0px) + var(--dx,0px)),calc(var(--my,0px) + var(--dy,0px)),0);transition:transform .48s cubic-bezier(.17,.83,.3,1);will-change:transform}
+.map9 #nav9{cursor:grab}.map9 #nav9:active{cursor:grabbing}.map9 #nav9:focus:not(:focus-visible){outline:0}
+#hover9{position:absolute;width:max-content;max-width:min(80%,360px);pointer-events:none;padding:7px 12px;border-radius:7px;background:#071426f2;border:1px solid #a7c8ed40;color:#fbdeab;box-shadow:0 8px 30px #01031299;font:13px/1.35 Consolas,"Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+#dataCard9,.voyage9 .about9{position:absolute;z-index:2;top:5%;right:2.65vw;width:clamp(224px,20vw,325px);max-height:76%;overflow:auto;padding:18px 6px 15px;scrollbar-width:thin;scrollbar-color:#b0ceeb63 transparent;text-shadow:0 2px 7px #000}
+.voyage9 .about9{background:linear-gradient(90deg,#04081300,#05091599 18%,#03091266);border-color:#f8d49c45}
+.about9 .eyebrow,#dataCard9 .eyebrow{font-size:11px;letter-spacing:.21em;color:#f0c78c}
+.about9 p{margin:9px 0;color:#c5d2e1}.about9 h2{margin:12px 0 10px;font-size:clamp(22px,2.05vw,35px)}.about9 a{width:fit-content;font-size:14px}
+#dataCard9{padding:22px 18px;background:linear-gradient(134deg,#091624f5,#0d121feb);border:1px solid #9dbeda3d;border-radius:18px;box-shadow:0 19px 60px #01030c8a;backdrop-filter:blur(17px);overflow-wrap:anywhere;color:#c2d8ea;line-height:1.5}
+#dataCard9 h3{margin:11px 0 4px;color:#fff;font-size:clamp(18px,1.65vw,29px)}
+#dataCard9 strong{color:#f7d499;font-size:14px}#dataCard9 .eyebrow{padding-right:24px;font-size:10px}#dataCard9 a{display:block;color:#7ce3d5;margin:12px 0}#dataCard9 p{font-size:14px;margin:10px 0}#aim9{font-size:13px;margin-top:13px}#dataCard9 small,.coords9{color:#97afc5}
+.companions9 a{background:#19283c80;border:1px solid #97bad72c;padding:8px 10px;border-radius:7px;font-size:13px}
+.companions9 a:hover{background:#1f364e;box-shadow:0 4px 20px #061325}
+.exit9{position:absolute;right:10px;top:8px;min-width:29px;line-height:1.1;padding:4px;font-size:20px;border-color:transparent;background:#b3d2f318}
+.voyage9.inspecting9 .about9{display:none}.voyage9 .tools9 button.off{opacity:.54}.voyage9 .dock9{width:min(52%,740px);border-radius:21px;background:#06101eca;box-shadow:0 10px 52px #02030ac2}
+.track9{width:clamp(170px,16vw,270px);padding-top:9px;padding-bottom:9px}
+.track9 button{font-size:clamp(13px,.98vw,16px);color:#abbcd5;line-height:1.3;gap:17px}
+@media(min-width:861px) and (min-height:600px){
+.track9 button.on{padding-bottom:11px;min-height:clamp(49px,6.7vh,71px)}
+.track9 button.on small{display:block;position:absolute;left:30px;bottom:4px;color:#91b4cc;letter-spacing:.09em;font:11px/1.2 Consolas,monospace}
+}
+.calendar9{margin:16px 0 9px;padding:15px 0 11px;border-top:1px solid #c8e6ff24;border-bottom:1px solid #c8e6ff24}
+.calendar9 label{font:12px Consolas,monospace;letter-spacing:.04em;color:#acc6dd}
+.calendar9 input[type=date]{display:block;width:100%;margin:10px 0 7px;font:14px Consolas,monospace;background:#0d1d31aa;border:1px solid #b9d2f42b;padding:7px 11px;border-radius:8px;color:#c9e7ff;color-scheme:dark}
+.calendar9 input[type=range]{display:block;width:100%;margin:9px 0 12px;accent-color:#f5cc91}
+.calendar9>div{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.calendar9 select{font-size:12px;padding:6px 8px;color:#c9e7ff}
+#counts9{color:#95b4ca;font:11px/1.85 Consolas,monospace;word-break:keep-all;margin-top:18px}
+.layerMenu9,.angle9{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:14px 0 21px}
+.layerMenu9 label{display:flex;align-items:center;gap:8px;border:1px solid #9abede33;border-radius:9px;background:#101f32;padding:11px 9px;color:#c6d5e4;font-size:14px}
+.layerMenu9 small{font:11px Consolas,monospace;margin-left:auto;color:#9dc7de}
+.layerMenu9 input{accent-color:#78dccc}
+#inside #jump9{min-width:100px;width:65%;font-size:17px;padding:11px;border-radius:9px;border:1px solid #a5cfe438;background:#152034;color:white}
+@media(max-width:1100px){.voyage9 .tools9{gap:3px}.voyage9 .tools9 button{padding:5px 7px}}
+@media(max-width:860px){
+ .voyage9 .track9{width:100%;background:linear-gradient(#030915f2,#050b1857);padding:3px 9px}
+ .voyage9 .track9 button{white-space:nowrap}.voyage9 .dock9{bottom:1.4%;width:96%;padding:4px 8px;border-radius:16px}
+ .voyage9 .tools9{justify-content:safe center;overflow-x:auto;scrollbar-width:none}.voyage9 .tools9 button{flex:none;padding:6px 5px;font-size:12px}
+ .voyage9 .seek9 button{padding:3px 7px}.voyage9 .seek9{gap:3px;min-height:33px}
+ #dataCard9,.voyage9 .about9{width:min(92%,364px);top:10%;right:4%;max-height:71%;padding:16px;background:#050d1af5;border:1px solid #9ac5ed33;border-radius:15px}
+ .about9 p{line-height:1.6}.voyage9 .calendar9{margin:9px 0;padding:9px 0}.voyage9 .map9 canvas{max-width:none}
+}
+@media(max-width:540px){.layerMenu9{grid-template-columns:1fr}.layerMenu9 label{padding:8px 12px}.voyage9 #state9{top:50px}.angle9{grid-template-columns:1fr}.calendar9 input[type=date]{min-height:34px}}
+@media(orientation:landscape) and (max-height:510px){
+ .voyage9 .dock9{width:min(94%,510px)}.voyage9 #state9{top:5%}.voyage9 .tools9 button{padding:3px 6px}.voyage9 .seek9{min-height:24px}
+ .voyage9 .about9,#dataCard9{max-height:75%;top:2%}
+}
+@media(prefers-reduced-motion:reduce){.map9 #grain9{transition:none}.track9{scroll-behavior:auto}}
+
+#exoSearch9{display:block;width:100%;background:#071321;color:#f4d4ab;font-size:14px;border:1px solid #9bbde04d;border-radius:9px;padding:11px 12px}
+#exoOptions9{max-height:200px;overflow:auto;scrollbar-width:thin}#exoOptions9 a{display:block;color:#a2d7ec;padding:7px;font-size:13px;border-bottom:1px solid #a9bfda22}
+#exoOptions9 a:hover{background:#23364b}.chips9{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.chips9 a{border-radius:16px;background:#1a2b42;color:#b5cee4;font:12px Consolas,monospace;padding:7px 9px}.chips9 .chosen9{color:#09202b;background:#7cded6}
+#exoName9{margin:17px 0 0;font-size:22px;color:#ffd29b}.exo9 .meta9,.exo9 #exoStatus9,.exo9 #exoAbsent9{margin:6px 0 14px;font-size:13px;line-height:1.6}.exo9 #exoStatus9{color:#85d6cb}.exo9 #exoAbsent9{color:#ffc485}
+.exo9 .metrics b{font-size:16px}.exo9 .pair button,.exo9 .pair a{font-size:13px}.exo9 .metrics{margin-top:11px}
+.trueControls9{display:grid;gap:7px}.trueControls9>div{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.trueControls9 select{font-size:13px;padding:6px 9px;min-width:86px}
+.trueControls9 button,#inner9{padding:6px 8px;font-size:12px;color:#bddced;background:#112135}
+.trueControls9 #bodyText9{color:#82dcd4;font:13px/1.7 Consolas,"Microsoft YaHei",monospace;margin:3px 0;overflow-wrap:anywhere}
+.trueControls9 #bodyText9:empty{display:none}.bar8{scrollbar-width:none}.holeP9{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}.holeP9 button{padding:8px 4px;line-height:1.3;font-size:14px}
+@media(max-width:650px){.bar8 a{padding:6px 4px}.bar8 #guide8{padding:5px 6px}.voyage9 .about9{max-height:72%}}
+#reading9,#fieldRead9,#revText9,#integral9{margin:.7rem 0;font:13px/1.75 Consolas,"Microsoft YaHei",monospace;color:#eac58e}#reading9:empty{display:none}#pulseControls9 .range{margin-top:15px}#rail .boxIntro9{margin:8px 0 10px;color:#b3c8d7}#init9 button{font-size:13px}#rail #result9{font-size:14px;padding:9px 11px;margin:9px 0 13px}

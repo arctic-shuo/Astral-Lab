@@ -1,0 +1,116 @@
+/* Astral IX masthead. The mark leads home, leaving four stable sections. */
+:root{--h:74px;--deck:0px}
+body>header,body.home>header,.home:has(.expedition)>header{
+ display:flex;align-items:center;justify-content:space-between;gap:14px;height:var(--h);
+ padding:0 2vw;border-bottom:1px solid #a4c5e02e;background:#070d17;
+ color:#f6f8ff;box-shadow:none;backdrop-filter:none;
+ font:15px/1.65 "Segoe UI","Microsoft YaHei","PingFang SC",sans-serif
+}
+body>header .logo{font-family:inherit;gap:9px;color:inherit;letter-spacing:3px;white-space:nowrap}
+body>header .logo strong{font:600 21px/1.4 "Segoe UI","Microsoft YaHei",sans-serif}
+body>header .logo span{font:600 11px/1.2 "Segoe UI",sans-serif;letter-spacing:.19em;color:#ffdfad}
+body>header .logo span b{color:inherit}
+body>header #nav{display:flex;overflow:auto hidden;gap:clamp(15px,1.5vw,32px);align-items:stretch;justify-content:safe center;height:100%;min-width:0;scrollbar-width:none}
+body>header #nav a{font:400 14px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;letter-spacing:normal;color:#c9d4e0;flex:none}
+body>header #nav a svg{display:none}
+body>header #nav a:is(:hover,.active){color:#ffdfad}
+body>header #nav a.active:after{height:2px;bottom:-1px;background:#ffdfad;box-shadow:0 0 15px #ffdb917d}
+body>header .actions{gap:8px;color:#f6f8ff}
+body>header .actions .lang{order:1}
+body>header .actions #find{order:2}
+body>header .actions :is(.lang select,.music){color:#f6f8ff;border:1px solid #a4c5e02e;border-radius:20px;background:#080d1694}
+body>header .actions :is(.lang svg,#sound,#musicMenu,#sound[aria-pressed=false]){color:#ffdfad}
+body>header .actions button{color:#f6f8ff;border-radius:18px;box-shadow:none}
+body>header .actions button:hover{color:#ffdfad;background:#ffffff1f}
+body>header .actions #more10{display:none}
+#more10 svg{width:21px;height:21px;fill:currentColor}
+body:has(>#deck10:not([hidden])){--deck:48px}
+body.workspace10 #deck10{
+ background:#090e16;border-bottom:1px solid #a4c5e026;color:#eee2cd
+}
+body.workspace10 #deck10 .route10 a{color:#c9d4e0;font-size:14px}
+body.workspace10 #deck10 .route10 a:is(:hover,.sel9){color:#ffdfad}
+body.workspace10 #deck10 #switch10{padding-left:0}
+body.workspace10 #deck10 #switch10:before{display:none}
+body:has(>#paths10:not([hidden])){--deck:62px}
+#paths10[hidden]{display:none!important}
+#paths10{
+ height:var(--deck);display:flex;align-items:center;justify-content:safe center;gap:9px;
+ padding:0 14px;overflow-x:auto;scrollbar-width:none;background:#080909;color:#eee2cd
+}
+#paths10 :is(.vView,.vTools){
+ display:flex;align-items:center;flex-shrink:0;border:1px solid #ab956f45;backdrop-filter:blur(18px);
+ background:#090907bd;border-radius:15px;padding:5px;box-shadow:0 7px 24px #0005
+}
+#paths10 button{
+ display:block;cursor:pointer;user-select:none;border:0;background:none;color:inherit;
+ min-width:0;min-height:0;font:500 13px/1.4 Inter,"Segoe UI","Microsoft YaHei",sans-serif;
+ padding:8px 13px;border-radius:10px;white-space:nowrap;letter-spacing:.025em
+}
+#paths10 button:hover{background:#ffffff14;color:#fff8e6}
+#paths10 button[aria-current=true]{background:linear-gradient(#ffe3ae,#e3ab74);color:#211508;box-shadow:0 1px 13px #e5a46542}
+#paths10[data-view=true] .vc0 i{width:11px;height:11px}
+@media(max-width:1200px){
+ :root{--h:64px}
+ body>header .logo span{display:none}
+ body>header,body.home>header,.home:has(.expedition)>header{padding-inline:12px}
+ body>header .actions{gap:3px}
+}
+@media(max-width:950px),(max-height:520px){
+ :root{--h:54px}
+ body:has(>#deck10:not([hidden])){--deck:42px}
+ body:has(>#paths10:not([hidden])){--deck:48px}
+ body>header,body.home>header,.home:has(.expedition)>header{padding-inline:12px;gap:9px}
+ body>header .logo span{display:none}
+ body>header .logo img{width:31px;height:31px}
+ body>header .logo strong{font-size:17px}
+ body>header #nav{gap:clamp(13px,3.6vw,24px)}
+ body>header #nav a{font-size:13px}
+ body>header .actions{position:relative;flex:none;z-index:13;width:32px;gap:0;height:40px}
+ body>header .actions #more10{display:inline-flex;order:8;width:32px;padding:5px;align-items:center;justify-content:center;flex:none}
+ body:not(.moreOpen10)>header .actions>:not(#more10){display:none}
+ body.moreOpen10>header .actions{
+  position:absolute;right:10px;top:calc(100% + 5px);display:flex;align-items:center;
+  width:max-content;max-width:calc(100vw - 20px);height:54px;justify-content:space-between;gap:3px;
+  padding:6px 12px;background:#080e18fa;border:1px solid #a4c5e040;border-radius:13px;box-shadow:0 8px 28px #0006
+ }
+ body.moreOpen10>header .actions #more10{position:absolute;right:1px;top:calc(-1 * var(--h) + 4px);color:#ffdfad}
+ body.moreOpen10>header .actions :is(#full,#find,#about,.music,.lang){display:flex;align-items:center;justify-content:center}
+ body.moreOpen10>header .actions .lang select{width:80px;padding-inline:26px 4px}
+ body.moreOpen10>header #nav{margin-right:41px}
+ #paths10{padding-inline:9px;gap:7px}
+ #paths10 :is(.vView,.vTools){padding:3px;border-radius:12px}
+ #paths10 button{padding:7px 10px;font-size:12px}
+ #paths10 .vView i{display:none}
+}
+@media(max-width:620px){
+ :root{--h:49px}
+ body>header,body.home>header,.home:has(.expedition)>header{gap:6px;padding-inline:8px}
+ body>header .logo strong{display:none}
+ body>header .logo img{width:28px;height:28px}
+ body>header #nav{gap:clamp(9px,3vw,17px)}
+ body>header #nav a{font-size:clamp(12px,3.4vw,14px)}
+ body.moreOpen10>header #nav{margin-right:38px}
+ body.moreOpen10>header .actions #more10{right:-3px;top:-49px}
+ #paths10 button{padding-inline:9px}
+}
+@media(max-width:355px){
+ body>header,body.home>header,.home:has(.expedition)>header{gap:3px;padding-inline:6px}
+ body>header #nav{gap:9px}
+ body>header .logo img{width:26px;height:26px}
+}
+@media(max-height:520px) and (orientation:landscape){
+ :root{--h:40px}
+ body:has(>#deck10:not([hidden])){--deck:36px}
+ body:has(>#paths10:not([hidden])){--deck:40px}
+ body>header .logo strong{display:none}
+ body>header .logo img{height:26px;width:26px}
+ body>header #nav a{font-size:12px}
+ body.moreOpen10>header .actions #more10{top:-45px}
+ #paths10 button{padding:5px 9px}
+}
+
+@media(max-width:390px){
+ :lang(zh) #paths10 button{padding-inline:clamp(3px,calc(6.25vw - 16px),8px)}
+ :lang(zh) #paths10 .vView .vc0:after{margin-left:6px}
+}

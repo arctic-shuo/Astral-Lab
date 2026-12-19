@@ -1,0 +1,16 @@
+This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program.
+Christiansen et al. (2025) • https://doi.org/10.3847/PSJ/ade3c2
+NASA Exoplanet Archive, Planetary Systems Composite Parameters (pscomppars) • https://doi.org/10.26133/NEA13
+https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html
+https://exoplanetarchive.ipac.caltech.edu/docs/API_PS_columns.html
+Snapshot retrieved 2026-12-17. CSV SHA-256 7cd2103e056bc24dd762eadbe2ad8e64a4920732f5513a91f513a5982e5c6eec
+select pl_name,hostname,ra,dec,sy_dist,disc_year,discoverymethod,pl_orbper,pl_orbsmax,pl_orbeccen,pl_orbincl,pl_rade,pl_bmasse,st_mass,st_rad,st_teff,pl_trandep,pl_trandur,pl_rvamp,pl_bmassprov,tran_flag,disc_facility from pscomppars where sy_dist>0 order by sy_dist
+https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+pl_name%2Chostname%2Cra%2Cdec%2Csy_dist%2Cdisc_year%2Cdiscoverymethod%2Cpl_orbper%2Cpl_orbsmax%2Cpl_orbeccen%2Cpl_orbincl%2Cpl_rade%2Cpl_bmasse%2Cst_mass%2Cst_rad%2Cst_teff%2Cpl_trandep%2Cpl_trandur%2Cpl_rvamp%2Cpl_bmassprov%2Ctran_flag%2Cdisc_facility+from+pscomppars+where+sy_dist%3E0+order+by+sy_dist&format=csv
+
+The local subset exodata9.js uses exactly the order of the selected columns. Empty numerical entries are null.
+Only planets with positive sy_dist (pc) are included. Grouping by hostname is for navigation.
+The archive may combine multiple publications and inferred values for one object. In particular,
+pl_rade and pl_bmasse can use a mass-radius relationship. Never assume a missing inclination is observed.
+pl_trandep is a percentage and pl_trandur is in hours. Planet masses in Earth units use the archived provenance.
+For the original publications and any individual measurement follow the archive overview link in each object's panel.
+The generated curves are educational models, independent of any archive time-series data. This site has no NASA endorsement.

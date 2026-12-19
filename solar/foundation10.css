@@ -1,0 +1,30 @@
+/* One set of tokens for the observatory, solar/ocean scenes and orbital lab.
+   Fonts are the local, licensed copies in solar/fonts. */
+@font-face{font-family:Orbit Sans;src:url(fonts/inter-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Orbit Mono;src:url(fonts/ibm-plex-mono-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Orbit Mono;src:url(fonts/ibm-plex-mono-500.woff2) format('woff2');font-weight:500 700;font-display:swap}
+:root{
+ --night:#0e0e0d;--deep:#121210;--panel:#191916;--raised:#262520;--field:#100f0e;
+ --glass:rgba(24,23,20,.968);--edge:#dfcca836;--subtle:#e3d5be20;
+ --title:#f8f1e5;--ink:#e5ded1;--muted:#bdb5a8;--quiet:#a29a8f;
+ --accent:#e8bd88;--accent-ink:#251b0f;--selected:#362c20;--focus:#ffdaa5;
+ --accent-soft:#e7b67615;--accent-edge:#edbe8361;
+ --round:5px;--radius:9px;--shadow:0 15px 46px #0006;
+ --serif:"Iowan Old Style","Palatino Linotype","Georgia","Songti SC","STSong","SimSun","Noto Serif CJK SC",serif;
+ --ui:"Orbit Sans","Segoe UI","Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",sans-serif;
+ --digits:"Orbit Mono","Cascadia Mono",Consolas,"Microsoft YaHei UI",monospace;
+ --heading:"Segoe UI Variable","Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;
+ --mono:var(--digits);--gold:var(--focus);--dim:var(--muted);--mint:var(--accent);--line:var(--edge);
+ --wash:linear-gradient(165deg,#181714,var(--night) 68%);
+ color-scheme:dark;accent-color:var(--accent);font-variant-numeric:tabular-nums
+}
+html,body{font-family:var(--ui);color:var(--ink);background-color:var(--night);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--heading);color:var(--title);line-height:1.35;text-wrap:balance}
+button,select,input{font-family:inherit}
+input::placeholder{color:var(--quiet);opacity:1}
+input[type=range],input[type=checkbox],input[type=radio]{accent-color:var(--accent)}
+::selection{background:#956736a8;color:#fff}
+*{scrollbar-color:#665a4b transparent;scrollbar-width:thin}
+:where(a,button,input,select,summary,[tabindex]):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+:where(a,button,summary){-webkit-tap-highlight-color:transparent}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:0s!important;transition-duration:0s!important;scroll-behavior:auto!important}}

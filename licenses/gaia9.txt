@@ -1,0 +1,7 @@
+Data: Gaia DR3 QSO candidates, retrieved using Gaia Archive TAP.
+https://gea.esac.esa.int/archive/
+Gaia Collaboration, Vallenari et al. 2023, A&A 674 A1, https://doi.org/10.1051/0004-6361/202243940
+This work has made use of data from the European Space Agency (ESA) mission Gaia (https://www.cosmos.esa.int/gaia), processed by the Gaia Data Processing and Analysis Consortium (DPAC, https://www.cosmos.esa.int/web/gaia/dpac/consortium). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the Gaia Multilateral Agreement.
+Coordinates rounded to 6 decimal degrees. Redshifts are estimates. Comoving distances derived for flat LCDM (H0=67.4 km/s/Mpc, Omega_m=.315); Omega_r=.000092. This is a filtered, incomplete educational sample.
+Query:
+SELECT TOP 15000 a.source_id,b.ra,b.dec,a.redshift_qsoc FROM gaiadr3.qso_candidates AS a JOIN gaiadr3.gaia_source_lite AS b ON a.source_id=b.source_id WHERE a.flags_qsoc=0 AND a.classprob_dsc_combmod_quasar>0.95 AND a.redshift_qsoc>0.01 AND a.redshift_qsoc<7 AND MOD(a.source_id,211)=0

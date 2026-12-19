@@ -1,0 +1,9 @@
+# Preserve the tested static files and upstream notices byte for byte.
+* -text
+*.md text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.webp binary
+*.jpg binary
+*.woff2 binary
+*.mp3 binary

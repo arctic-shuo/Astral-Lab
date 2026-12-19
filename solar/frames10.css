@@ -1,0 +1,354 @@
+/* Embedded scenes share shell tokens but retain physical data colours. */
+html body{font-family:var(--ui);color:var(--ink);background-color:var(--night)}
+html body *{scrollbar-color:#665a4b transparent}
+html body :is(button,input[type=checkbox],input[type=range],select){accent-color:var(--accent)}
+html body :is(button,a,select,input):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+html body #root:has(#voyage){background:var(--wash);color:var(--ink)}
+#root:has(#voyage) :is(header,main,aside){font-family:var(--ui)}
+#root:has(#voyage) header{min-height:62px;padding:10px 2vw;border-bottom:1px solid var(--edge);background:var(--deep)}
+#root:has(#voyage) :is(button,select){background:var(--raised);border:1px solid var(--edge);border-radius:var(--round);color:var(--ink)}
+#root:has(#voyage) :is(button[aria-pressed=true],button:hover){background:var(--accent);color:var(--accent-ink)}
+#root:has(#voyage) :is(b,.kicker,#hint){color:var(--accent);font-family:var(--digits)}
+#root:has(#voyage) aside{border:1px solid var(--edge);border-radius:var(--radius);background:var(--panel)}
+#root:has(#voyage) aside h1{font-family:var(--heading);font-weight:600;color:var(--title)}
+#root:has(#voyage) #detail :is(h2,h3,summary){color:var(--accent)}
+#root:has(#voyage) #zoom{background:var(--glass);border-radius:var(--round)}
+
+
+/* Same surface, labels, accent and UI language in the solar atlas.
+   Particle, texture, orbital and data legend colours are intentionally untouched. */
+#root .atlas{--paper:var(--ink);--gold:var(--focus);--cream:var(--title);font-family:var(--ui);color:var(--ink)}
+#root .atlas :is(.vPlanets button,.archive,.archive-rail,.timeline,.quote-rail,.catalogpanel,.vReader,.vIndex,.vMenu,.search-panel,.vCamera button){
+ font-family:var(--ui);color:var(--ink)
+}
+#root .atlas :is(.vCamera,.archive,.archive-rail,.catalogpanel,.vReader,.vIndex,.vMenu,.search-panel){
+ background:var(--glass);border:1px solid var(--edge);border-radius:var(--radius);
+ color:var(--ink);box-shadow:var(--shadow);backdrop-filter:blur(16px)
+}
+#root .atlas :is(.vCamera button,.vReader button,.archive button,.archive-rail button,.archive input,.catalogpanel button,.timeline__play){
+ border-radius:var(--round);font-family:var(--ui);color:var(--ink);border-color:var(--edge);letter-spacing:.015em
+}
+#root .atlas .timeline__play{background:var(--raised);border:1px solid var(--edge)}
+#root .atlas :is(.archive button,.archive input,.catalogpanel button){background:var(--field)}
+#root .atlas :is(.archive button,.archive-rail button,.vReader button,.catalogpanel button,.vCamera button,.timeline__play):hover{
+ background:var(--selected);color:var(--accent);border-color:var(--accent-edge)
+}
+#root .atlas :is(.vReader .vGo,.archive button[aria-pressed=true],.archive-rail .is-active,.vPlanets button.on){
+ background:var(--accent);color:var(--accent-ink);box-shadow:none
+}
+#root .atlas .timeline{background:linear-gradient(0deg,#0e0e0df7,#151412c9 68%,transparent)}
+#root .atlas :is(.archive__label,.quote-rail__label,.archive__id,.timeline__stat,.archive-rail__title,.provenance__meta){
+ font-family:var(--digits);color:var(--accent);letter-spacing:.08em
+}
+#root .atlas :is(.timeline__year,.yearEntry,.archive__row dd,.vReader em){font-family:var(--digits);color:var(--focus)}
+#root .atlas :is(.archive__name,.archive h2,.vReader h2,.catalogpanel h2){font-family:var(--heading);font-weight:600;letter-spacing:.03em;color:var(--title)}
+#root .atlas :is(.archive__cn,.archive__body,.archive__type,.archive__lead,.archive__row dt,.timeline__hint,.quote-rail__meta,.vReader p,.archive__article,.archive p){
+ font-family:var(--ui);color:var(--ink);letter-spacing:.02em
+}
+#root .atlas .archive h4{font-family:var(--heading);color:var(--title);letter-spacing:.025em}
+#root .atlas .archive :is(.ocean-gateway,.visitMission,.body-observation,.encounter,.plateCard){background:var(--raised);border:1px solid var(--edge);border-radius:var(--round);color:var(--accent)}
+#root .atlas .archive :is(a,summary){color:var(--accent)}
+#root .atlas :is(.archive__section,.archive__hero,.archive__row){border-color:var(--edge)}
+#root .atlas .archive-rail__list button{border-left-color:transparent}
+#root .atlas .archive-rail__list button[aria-current=true]{border-left-color:var(--accent);background:var(--selected);color:var(--accent)}
+/* The orbital laboratory uses a dedicated iframe. Let its scientific
+   colour keys and quantum state thumbnails retain their own palettes. */
+html:has(#panel){--bg:var(--night);--purple:var(--accent);--active:var(--selected);--num:var(--ui);--sub:var(--quiet);--text:var(--ink)}
+html body:has(#panel){background:var(--night);color:var(--ink);font-family:var(--ui);--outer:clamp(10px,1.3vw,22px)}
+body:has(#panel) :is(#panel,#pathway,#stage,dialog,#tools,.switch){
+ background:var(--panel);border:1px solid var(--edge);border-radius:var(--radius);color:var(--ink)
+}
+body:has(#panel) :is(.brand h1,.heading h2,.pathTitle,#orbTitle,dialog h2){font-family:var(--heading);color:var(--title);font-weight:600}
+body:has(#panel) :is(.brand .en,#identity #energy,.stats strong,.heading output,.num,#orbM){font-family:var(--digits);color:var(--focus)}
+body:has(#panel) :is(.top button,.switch button,#panel button,button.sq,#tools button,select,.num,#track button,dialog button){
+ border-radius:8px;color:var(--ink);border-color:var(--edge);font-family:var(--ui)
+}
+body:has(#panel) :is(.switch,#track button,select,.num){background:var(--field)}
+body:has(#panel) :is(.switch,#tools){border-radius:var(--round)}
+body:has(#panel) :is(.num){font-family:var(--digits);color:var(--focus)}
+body:has(#panel) :is(#learn,#tip,.top button:hover,#panel button:hover,.switch button:hover,#track button:hover){color:var(--accent);border-color:var(--accent-edge);background:var(--selected)}
+body:has(#panel) :is(.switch button[aria-pressed=true],button[aria-pressed=true],#track button[aria-pressed=true]){
+ background:var(--selected);color:var(--accent);border-color:var(--accent-edge);box-shadow:none
+}
+body:has(#panel) #track button[aria-pressed=true]:after{background:var(--accent);box-shadow:0 0 7px var(--accent)}
+body:has(#panel) button.primary{background:var(--accent);color:var(--accent-ink);border-radius:var(--round);box-shadow:none}
+body:has(#panel) input[type=range]::-webkit-slider-thumb{background:var(--accent);box-shadow:0 0 0 2px var(--field)}
+body:has(#panel) input[type=range]{accent-color:var(--accent)}
+body:has(#panel) :is(#tip,#toast){color:var(--ink);background:var(--glass);border-color:var(--edge)}
+@media(max-width:800px){
+ #root:has(#voyage) header{min-height:45px;padding:7px 10px}
+ #root:has(#voyage) nav{scrollbar-width:none;overflow-x:auto;min-width:0}
+ #root:has(#voyage) header button{flex:none}
+}
+@media(max-height:500px){
+ #root:has(#voyage) header{min-height:40px;padding-block:4px}
+}
+
+/* Match the secondary menus, history reader and the introductory sequence. */
+#root .atlas :is(.navmenu,.searchpanel,.guide,.creatorpanel,.catalogpanel,.archive__top,.vStory,.vLookup,.vList,.vHeader,.vReader,.vInner,.vChapters,.vHits,.archive__list){
+ font-family:var(--ui);background:var(--panel);color:var(--ink);border-color:var(--edge)
+}
+#root .atlas :is(.archive__top,.vHeader,.vList,.archive-rail__title,.searchpanel__meta){background:var(--deep);color:var(--muted)}
+#root .atlas :is(.navmenu,.searchpanel,.guide,.creatorpanel,.catalogpanel,.vReader){
+ background:var(--glass);border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--edge)
+}
+#root .atlas :is(.worlds__item,.navmenu__item,.guide__row,.creatorpanel__note,.creatorpanel__links a,.creatorpanel__foot,.vList button,.vHits button,.vReader input,.vReader select,.searchpanel input,.orbit-telemetry,.catalogpanel__chip,.catalogpanel__search,.archive__search,.guide__close,.catalogpanel .archive__section,.vReader .vClose){
+ font-family:var(--ui);background:var(--field);color:var(--ink);border-color:var(--edge);border-radius:var(--round)
+}
+#root .atlas :is(.worlds__item,.navmenu__item,.guide__close,.creatorpanel__links a,.vHits button,.vList button,.vReader .vClose):hover,
+#root .atlas :is(.navmenu button,.catalogpanel button,.vReader button,.archive button)[aria-current=true],
+#root .atlas .vReader .vHeader [aria-pressed=true]{
+ color:var(--accent);border-color:var(--accent-edge);background:var(--selected)
+}
+#root .atlas :is(.vStory h2,.vStory h3,.vStory p,.vStory a,.vStory .vAlt,.creatorpanel__name,.archive__top .archive__name,.archive .archive__section h4,.catalogpanel h4){
+ font-family:var(--heading);color:var(--title);letter-spacing:.02em
+}
+#root .atlas :is(.vStory p,.guide__desc,.guide__note,.navmenu__item small,.worlds__hint,.creatorpanel__foot,.creatorpanel__links,.quote-rail p,.archive .archive__section p){color:var(--muted);font-family:var(--ui)}
+#root .atlas :is(.vStory .vYear,.vHeader>span,.vSource a,.vList time,.guide__key,.archive .archive__label,.creatorpanel a,.catalogpanel__chip,.vReader .vHits small,.intro__kicker){
+ color:var(--accent);font-family:var(--digits)
+}
+#root .atlas :is(.intro__title,.intro h1){color:var(--title);font-family:var(--heading);font-weight:600;letter-spacing:.07em}
+#root .atlas .vStory :is(.vGo,.vGo:hover){background:var(--accent);color:var(--accent-ink)}
+#root .atlas :is(.archive__section.encounter,.archive__section.plateCard){padding:15px;margin-top:12px}
+#root .atlas .archive__top{border-color:var(--edge)}
+#root .atlas .archive__close:hover{color:var(--accent)}
+#root .atlas :is(.vCamera,.archive__top .archive__close){box-shadow:none}
+body:has(#panel) :is(dialog,.dialogHead,.dialogBody,.modal,.settings,#atlasGrid button,.lesson,.sheet,.grid button){background:var(--panel);border-color:var(--edge);color:var(--ink)}
+body:has(#panel) :is(dialog,.sheet) :is(h2,h3){font-family:var(--heading);color:var(--title)}
+body:has(#panel) :is(dialog,.sheet) :is(button,input,select){border-color:var(--edge)}
+body:has(#panel) :is(.stepper button,.subtle,.actions button:not(#learn)){background-color:var(--raised);border-color:var(--edge)}
+body:has(#panel) :is(.subtle,.actions button,#tools button):hover{color:var(--accent);border-color:var(--accent-edge)}
+
+
+/* The embedded atlas keeps the original filter row and navigation. */
+.host10 #root .atlas .vReader{z-index:200}
+.host10 #root .atlas .vCamera{right:18px}
+.host10 #root .atlas .timeline[data-open="no"]{color:var(--ink)}
+.host10 #root .atlas :is(.mobilebar,.mobiledock){display:none!important}
+/* Reserve the timeline handle at the lower safe area. */
+.host10 #root .atlas[data-device=mobile] .timeline{bottom:env(safe-area-inset-bottom,0px)!important}
+.host10 #root .atlas[data-device=mobile] .timeline[data-open="no"]{transform:translateY(calc(100% - 48px))!important}
+.host10 #root .atlas[data-device=mobile] .timeline[data-open="yes"]{transform:none!important;max-height:88dvh;overflow-y:auto}
+.host10 #root .atlas[data-device=mobile] .vCamera{right:9px}
+
+/* Short orbit labels stay clear of the orbital plane and the camera controls. */
+.host10 #root .atlas .label--planet .label__inner{display:inline-flex;align-items:center;gap:5px;background:#151412ad;padding:3px 7px;border-radius:6px;border:1px solid #ece0c729;box-shadow:0 2px 11px #0e0e0d70}
+.host10 #root .atlas .label--planet .label__text{font:500 11px/1.3 var(--digits);letter-spacing:.055em;color:var(--accent);margin:0}
+.host10 #root .atlas .label--planet .label__sub{font:500 13px/1.25 var(--ui);letter-spacing:.02em;color:var(--title);margin:0}
+.host10 #root .atlas .label--planet .leader{background:linear-gradient(90deg,#ebc4896e,#ece0c788)}
+@media(max-width:735px){
+ .host10 #root .atlas .label--planet .label__inner{padding:3px 6px;border-radius:5px}
+ .host10:lang(zh) #root .atlas .label--planet .label__inner:has(.label__sub:not(:empty)) .label__text{display:none}
+ .host10:not(:lang(zh)) #root .atlas .label--planet .label__sub{display:none}
+ .host10 #root .atlas .label--planet .label__sub{font-size:12px}
+ .host10 #root .atlas .label--planet .label__text{font-size:10px}
+ .host10 #root .atlas .label--object .label__text{font-size:10px}
+ .host10 #root .atlas .label--object .label__sub{font-size:10px}
+ .host10 #root .atlas .vCamera{top:67%}
+}
+.host10 #root .atlas .onboard{background:#151412e8!important;border:1px solid var(--edge)!important;border-radius:var(--round)!important;color:var(--ink);box-shadow:0 12px 26px #15141252}
+.host10 #root .atlas .onboard button{border-color:var(--accent-edge)!important;border-radius:8px!important;background:var(--selected)!important;color:var(--accent)!important}
+.host10 #root .atlas .timeline,.host10 #root .atlas .vReader{background:linear-gradient(145deg,#221f1ae8,#0e0e0df2)!important;border-color:#ece0c737!important}
+.host10 #root .atlas .timeline__grab button{font-family:var(--ui)!important;color:var(--accent)!important}
+.host10 #root .atlas .timeline__head{color:var(--ink)}
+/* Leave breathing room for the first year and final tick on large displays. */
+.host10 #root .atlas[data-device=desktop] .timeline{padding:14px 16px 8px;border:1px solid #ece0c737}
+.host10 #root .atlas .timeline__head button{background:var(--raised)!important;border-color:var(--edge)!important;color:var(--title)!important}
+@media(max-width:735px){
+ .host10 #root .atlas .label--planet .label__inner{padding-inline:4px}
+ .host10 #root .atlas[data-device=mobile] .vCamera{top:69%}
+}
+
+/* In the measuring projection the host takes care of all picking and captions. */
+html.measuring10 .atlas>:not(.canvas-layer,canvas,.vignette,.grain),html.measuring10 :is(.vBar,.topbar,.ui-layer,.label-layer,.holo-layer,.timeline,.atlas-cursor,.ui-particles,.boot,.intro){display:none!important}
+html.measuring10 .atlas{pointer-events:none!important}
+
+/* A continuous observatory view, with annotations sitting on the sky. */
+.host10 #root .atlas .label--planet .label__inner{
+ background:none!important;border:0!important;border-radius:0;box-shadow:none!important;
+ padding:2px 3px;gap:6px;white-space:nowrap;
+ text-shadow:0 0 3px #000,0 1px 6px #000,0 0 9px #000,0 0 12px #000
+}
+.host10 #root .atlas .label--planet .label__text{color:#e7d4b7;font-size:11px;letter-spacing:.105em}
+.host10 #root .atlas .label--planet .label__sub{font-size:14px;color:#fff5e5;line-height:1.4;letter-spacing:.075em}
+.host10 #root .atlas .label--planet .leader{background:linear-gradient(90deg,#d8b17491,#ffebca9e)}
+.host10 #root .atlas .label--planet:is(:hover,:focus-within) :is(.label__sub,.label__text){color:var(--focus)}
+.host10 #root .atlas :is(.vCamera,.vCamera button){
+ border:0!important;border-radius:0!important;box-shadow:none!important;backdrop-filter:none!important;
+ background:transparent!important;text-shadow:0 1px 6px #000
+}
+.host10 #root .atlas .vCamera{
+ background:linear-gradient(90deg,transparent,#09090996 48%,transparent)!important
+}
+.host10 #root .atlas .vCamera button{color:#e4d5be!important}
+.host10 #root .atlas .vCamera button:hover{color:var(--focus)!important;transform:scale(1.12)}
+.host10 #root .atlas .quote-rail{padding-left:15px;border-color:#cfad7463}
+.host10 #root .atlas .quote-rail blockquote{font:400 clamp(14px,1.12vw,20px)/1.8 var(--serif);letter-spacing:.075em;color:#f9eed9}
+.host10 #root .atlas .quote-rail__label{font-size:10px;color:#dbc098;letter-spacing:.12em}
+.host10 #root .atlas .quote-rail__meta{color:#c6b9a8}
+.host10 #root .atlas .timeline{
+ background:linear-gradient(0deg,#0b0b0af5 15%,#0c0b0ad6 79%,transparent)!important;
+ border:0!important;border-radius:0!important;backdrop-filter:none!important;box-shadow:none!important
+}
+.host10 #root .atlas[data-device=desktop] .timeline{
+ left:0!important;right:0!important;bottom:0!important;width:100%!important;max-width:none!important;
+ padding:28px clamp(26px,4vw,100px) 18px;box-sizing:border-box
+}
+.host10 #root .atlas .timeline__head{align-items:center;color:#e8dbc8;gap:clamp(13px,1.5vw,26px)}
+.host10 #root .atlas .timeline__head :is(.timeline__year,button){
+ background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+ color:var(--accent)!important
+}
+.host10 #root .atlas .timeline__head .timeline__year{font-family:var(--serif)!important;font-weight:400;letter-spacing:.06em}
+.host10 #root .atlas .timeline__head button{border-bottom:1px solid var(--accent-edge)!important}
+.host10 #root .atlas .timeline__head button:hover{color:var(--focus)!important;border-color:currentColor!important}
+.host10 #root .atlas :is(.timeline__stat,.timeline__hint){color:#c1b5a5;letter-spacing:.04em}
+.host10 #root .atlas .timeline__stat b{color:var(--accent)}
+.host10 #root .atlas .timeline__axis{background:#e3c7953d}
+.host10 #root .atlas .timeline__labels{color:#dac4a5}
+.host10 #root .atlas .timeline .timeline__grab{background:linear-gradient(0deg,#0c0b0a,#100f0ed9);border-top:1px solid var(--edge)}
+.host10 #root .atlas .timeline .timeline__grab button{background:none!important;border:none!important}
+.host10 #root .atlas .onboard{
+ background:linear-gradient(90deg,#0c0b0acc,transparent)!important;
+ border:0!important;border-left:1px solid var(--accent-edge)!important;border-radius:0!important;
+ box-shadow:none!important;text-shadow:0 1px 5px #000;backdrop-filter:none!important
+}
+.host10 #root .atlas .onboard button,.host10 #root .atlas .archive .measureLink10{
+ background:none!important;color:var(--accent)!important;border:0!important;
+ border-radius:0!important;padding:5px 0;border-bottom:1px solid var(--accent-edge)!important
+}
+.host10 #root .atlas .archive .measureLink10{font-size:14px;min-height:34px;margin:10px 0 0}
+.host10 #root .atlas :is(.archive,.archive-rail,.catalogpanel,.vReader,.vIndex,.vMenu,.navmenu){
+ border-radius:5px!important;background:#151411f5!important;border-color:var(--edge)!important;box-shadow:0 12px 38px #0005
+}
+.host10 #root .atlas :is(.archive__name,.vReader h2,.vStory h2,.vStory h3,.catalogpanel h2){
+ font-family:var(--serif)!important;letter-spacing:.055em;font-weight:500;line-height:1.4
+}
+.host10 #root .atlas :is(.archive-rail__list button,.navmenu__item,.vHits button,.vList button,.worlds__item,.creatorpanel__note){
+ border:0!important;border-radius:0!important;background:none!important;
+ border-bottom:1px solid var(--subtle)!important;box-shadow:none!important;color:var(--ink)
+}
+.host10 #root .atlas :is(.archive-rail__list button,.navmenu__item,.vHits button,.vList button,.worlds__item):is(:hover,[aria-current=true]){
+ background:var(--accent-soft)!important;color:var(--focus)!important
+}
+.host10 #root .atlas :is(.vHeader,.archive__top,.archive__section,.archive__hero,.archive__row,.plateCard,.encounter,.archive__close){
+ border-radius:0!important;box-shadow:none!important;border-color:var(--edge)!important
+}
+.host10 #root .atlas :is(.archive__section,.archive__hero,.archive__row,.plateCard,.encounter,.archive__close){
+ background:none!important;color:var(--ink)
+}
+.host10 #root .atlas .archive__row dt{color:var(--muted)}
+@media(max-width:1280px){.host10 #root .atlas .timeline__hint{display:none!important}}
+@media(max-width:735px){
+ .host10 #root .atlas .label--planet .label__sub{font-size:12px}
+ .host10 #root .atlas .label--planet .label__text{font-size:10px}
+ .host10 #root .atlas .timeline__head{gap:8px;flex-wrap:wrap}
+ .host10 #root .atlas[data-device=mobile] .timeline{background:#11100ffa!important}
+}
+
+/* Keep the globe's dark hemisphere clear of background names. */
+#root .atlas:has(.vBar[data-body=earth]) :is(.label-layer,.label,.holo-layer,.orbit-telemetry){display:none!important}
+
+/* On the distance axis it is still the full interactive atlas. */
+html.atlasAxis10 #root .atlas :is(.timeline,.onboard,.vJourney){display:none!important}
+html.atlasAxis10 #root .atlas .vCamera{bottom:auto!important;top:48%!important}
+html.atlasAxis10 #root .atlas :is(.vPlanets,.vCamera){max-height:58%}
+html.atlasFar10 #root .atlas :is(.label-layer,.label,.vCamera,.vPlanets,.quote-rail,.holo-layer){display:none!important}
+
+.host10 #root .atlas[data-device=mobile] .timeline .timeline__grab{height:47px!important;min-height:47px!important}
+.host10 #root .atlas:has(.vBar[data-level="ATLAS"]) .backbtn{display:none!important}
+
+/* IX atlas navigation. Retain the original desktop geometry, including the
+   utilities on the far right. A compact arrangement keeps both rows usable. */
+.host10 #root .atlas .moreAtlas10{display:none!important}
+.host10 #root .atlas .vBar .vTools{order:0}
+.host10 #root .atlas .topbar:has(.navmenu){z-index:110!important}
+.host10 #root .atlas:has(.navmenu) .vBar{visibility:hidden}
+html.atlasAxis10 #root .atlas .vc3{box-shadow:inset 0 -2px #ffdfada8;color:#ffdfad}
+@media(min-width:1050px) and (max-width:1350px){
+ .host10:lang(zh) #root .atlas .topbar__scene .navbtn em{display:inline!important}
+}
+@media(max-width:925px),(max-height:520px){
+ .host10 #root .atlas .topbar{
+  inset:0 0 auto!important;width:100%!important;height:auto!important;padding:9px 12px 0!important;
+  display:block!important;z-index:100;pointer-events:none
+ }
+ .host10 #root .atlas .topbar__row{
+  display:flex!important;flex-wrap:nowrap!important;align-items:center;justify-content:space-between!important;
+  position:static!important;gap:7px!important;height:38px!important;width:100%
+ }
+ .host10 #root .atlas .topbar__row :is(.topbar__left,.topbar__scene,.topbar__utility){
+  display:flex!important;align-items:center;flex-wrap:nowrap!important;position:static!important;
+  transform:none!important;margin:0!important;gap:5px!important;
+  white-space:nowrap;pointer-events:auto
+ }
+ .host10 #root .atlas .topbar .navbtn{
+  padding:6px 9px!important;letter-spacing:.025em!important;font-size:12px!important;
+  height:36px!important;min-height:36px!important;pointer-events:auto;line-height:1.3
+ }
+ .host10 #root .atlas .topbar .navbtn em{display:none!important}
+ .host10 #root .atlas .vBar[data-level=ATLAS]{
+  left:50%!important;top:56px!important;max-width:calc(100% - 20px)!important;
+  transform:translateX(-50%)!important;z-index:44;overflow-x:auto;scrollbar-width:none;gap:7px
+ }
+ .host10 #root .atlas .vBar :is(.vView,.vTools){padding:3px;border-radius:12px}
+ .host10 #root .atlas .vBar button{
+  font-size:12px;min-height:34px!important;padding:6px 9px!important;height:34px;white-space:nowrap
+ }
+ .host10 #root .atlas .vBar button i{display:none}
+ .host10 #root .atlas .vBar .vTools .vDrift{font-size:17px}
+ .host10 #root .atlas .quote-rail{top:116px!important}
+ .host10 #root .atlas .topbar .navgroup{position:static!important;isolation:auto!important;backdrop-filter:none!important}
+ .host10 #root .atlas .topbar .navmenu{
+  position:absolute!important;left:50%!important;top:53px!important;right:auto!important;
+  transform:translateX(-50%)!important;margin:0!important;z-index:220!important;
+  min-width:0!important;width:min(390px,calc(100vw - 24px))!important;
+  max-width:calc(100vw - 24px)!important;max-height:calc(100dvh - 65px)!important;overflow:auto;
+  white-space:normal;pointer-events:auto
+ }
+}
+@media(max-width:800px){
+ .host10 #root .atlas .topbar{padding-inline:8px!important}
+ .host10 #root .atlas .topbar__row{justify-content:center!important}
+ .host10 #root .atlas .topbar__row .topbar__left{display:none!important}
+ .host10 #root .atlas .topbar__row .moreAtlas10{display:block!important}
+ .host10 #root .atlas .topbar__row .topbar__utility{display:none!important}
+ .host10.extraTools10 #root .atlas .topbar__row .topbar__utility{
+  display:flex!important;position:absolute!important;top:53px;left:50%;transform:translateX(-50%)!important;
+  width:max-content;max-width:calc(100vw - 12px);border-radius:13px;border:1px solid #ab956f45;
+  padding:5px;background:#0d0c0afc;overflow-x:auto;gap:1px!important
+ }
+ .host10 #root .atlas .vBar[data-level=ATLAS] .vTools,.host10.extraTools10 #root .atlas .vBar .vView{display:none}
+ .host10.extraTools10 #root .atlas .vBar[data-level=ATLAS] .vTools{display:flex;background:#0d0c0afc}
+ .host10.extraTools10 #root .atlas .vBar[data-level=ATLAS]{top:105px!important}
+ .host10 #root .atlas .vBar[data-level=ATLAS]{max-width:calc(100% - 16px)!important}
+ .host10 #root .atlas .vBar .vView button{padding-inline:clamp(6px,2.1vw,10px)!important}
+ .host10 #root .atlas .topbar .navbtn{padding-inline:clamp(5px,2.6vw,15px)!important}
+ .host10 #root .atlas .topbar__scene{min-width:0}
+ .host10 #root .atlas .topbar .navgroup{flex-shrink:0}
+ .host10 #root .atlas .topbar__row .topbar__scene .navbtn{white-space:nowrap}
+ .host10 #root .atlas .topbar__utility .navbtn{padding-inline:8px!important}
+ .host10 #root .atlas .topbar__utility .navgroup:empty{display:none!important}
+}
+@media(max-height:520px){
+ .host10 #root .atlas .topbar{padding-top:3px!important}
+ .host10 #root .atlas .topbar .navbtn{min-height:31px!important;height:31px!important}
+ .host10 #root .atlas .vBar[data-level=ATLAS]{top:43px!important}
+ .host10 #root .atlas .vBar button{height:29px;min-height:29px!important;padding-block:4px!important}
+ .host10 #root .atlas .quote-rail{display:none!important}
+}
+
+/* Very short labels can all fit at 320 CSS pixels. Larger translations
+   retain touch-sized buttons and scroll within the strip, never the page. */
+@media(max-width:390px){
+ .host10:lang(zh) #root .atlas .vBar .vView button{padding-inline:clamp(3px,calc(6.25vw - 16px),8px)!important}
+ .host10:lang(zh) #root .atlas .vBar .vView .vc0:after{margin-left:6px}
+ .host10:not(:lang(zh)) #root .atlas .topbar .navbtn{
+  font-size:11px!important;letter-spacing:0!important;padding-inline:clamp(3px,calc(6vw - 16px),8px)!important
+ }
+ .host10:not(:lang(zh)) #root .atlas .topbar__row .topbar__scene{gap:3px!important}
+}
+@media(max-width:800px) and (max-height:520px){
+ .host10.extraTools10 #root .atlas .topbar__row .topbar__utility{top:45px}
+ .host10.extraTools10 #root .atlas .vBar[data-level=ATLAS]{top:92px!important}
+}

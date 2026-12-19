@@ -1,0 +1,42 @@
+Planet observations · NASA Image and Video Library / Photojournal
+Files resized and converted to WebP. The interactive overlays and descriptions were added by Astral Lab.
+
+sun · PIA22508 · Ballet of Loops
+NASA/GSFC/Solar Dynamics Observatory
+https://science.nasa.gov/photojournal/ballet-of-loops/
+
+mercury · PIA19213 · The Mighty Caloris
+NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington
+https://science.nasa.gov/photojournal/the-mighty-caloris/
+
+venus · PIA00461 · Venus - Mosaic of Bahet and Onatah Coronae
+NASA/JPL
+https://science.nasa.gov/photojournal/venus-mosaic-of-bahet-and-onatah-coronae/
+
+earth · PIA23645 · Pale Blue Dot Revisited
+NASA/JPL-Caltech
+https://images.nasa.gov/details/PIA23645
+
+mars · PIA26252 · Jezero Crater Delta
+NASA/JPL-Caltech/ASU
+https://science.nasa.gov/photojournal/jezero-crater-delta-2/
+
+jupiter · PIA00022 · Jupiter Great Red Spot Mosaic
+NASA/JPL
+https://science.nasa.gov/photojournal/jupiter-great-red-spot-mosaic/
+
+saturn · PIA11588 · Shadow South of Another
+NASA/JPL/Space Science Institute
+https://science.nasa.gov/photojournal/shadow-south-of-another/
+
+uranus · PIA00346 · Color Voyager 2 Image Showing Crescent Uranus
+NASA/JPL/USGS
+https://science.nasa.gov/photojournal/color-voyager-2-image-showing-crescent-uranus/
+
+neptune · PIA00052 · Neptune Great Dark Spot in High Resolution
+NASA/JPL
+https://science.nasa.gov/photojournal/neptune-great-dark-spot-in-high-resolution/
+
+pluto · PIA20464 · Pluto Mysterious, Floating Hills
+NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute
+https://science.nasa.gov/photojournal/plutos-mysterious-floating-hills/

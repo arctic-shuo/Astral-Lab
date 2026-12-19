@@ -1,0 +1,44 @@
+Astral Lab III   |   Credits and data
+
+The Hubble archive
+https://esahubble.org/images/
+https://esahubble.org/copyright/
+https://creativecommons.org/licenses/by/4.0/
+The observation credits and release links on each tile and detail page must travel with the corresponding image. The exact byline for each entry is stored in plates.js at index 5. The release URL is https://esahubble.org/images/{id}/ using index 1. The supplied image and thumbnail are reduced or recompressed WebP derivatives. Some objects appear at different wavelengths, epochs or fields of view. The telescope, processing team and observatory vary by image.
+
+Featured images
+The gallery and landing page use NASA Science releases from the James Webb Space Telescope and Hubble. See the original links, credits and image dimensions in data.js and the Sources page. The landing image is NGC 3132 by NASA, ESA, CSA, STScI. The deep-field card is a crop of SMACS 0723. Resized and encoded as JPEG or WebP. No endorsement is implied.
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+Earth texture adapted from the Three.js example at https://threejs.org/examples/textures/planets/earth_atmos_2048.jpg
+Approximate planetary orbits from https://ssd.jpl.nasa.gov/planets/approx_pos.html
+
+HYG v4.0
+David Nash / Astronomy Nexus. Adapted data are licensed under CC BY-SA 4.0.
+https://github.com/astronexus/HYG-Database
+https://creativecommons.org/licenses/by-sa/4.0/
+Sources include Hipparcos, Yale Bright Star and Gliese catalogs. The adapted catalog in hyg.js is available under the same license. Coordinate conversion, subset of fields, unknown distance flags and numerical repacking were applied. Each 25-byte little-endian record stores RA (deg), declination (deg), distance (pc or −1) as float32, magnitude and B−V index in hundredths as int16, HIP and HYG IDs as uint32 and a constellation index as uint8. Missing B−V defaults to 0.48 for display. The solar record at index zero is omitted on the celestial sphere.
+
+Olaf Frohn, d3-celestial
+https://github.com/ofrohn/d3-celestial
+Constellation line and Messier datasets simplified and re-encoded. See sky.txt.
+
+Solar System Atlas contributors
+https://github.com/sanyanla/planet/tree/de4588d4644b00824d241a974d97f3ccad3e5d74
+See atlas.txt for the MIT license. Selected parts of astronomy/cometOrbit.ts, data/comets.ts and scene/StarField.tsx were adapted for standalone JS and WebGL in comets.js and universe.js. Changes include safeguarded Kepler iteration, argument-of-perihelion rotation, approximate phase corrections for 1P and C/1995 O1 from historical perihelia, logarithmic scale and new particle shaders. These are teaching models, unsuitable for ephemeris predictions.
+https://science.nasa.gov/solar-system/comets/1p-halley/
+https://science.nasa.gov/solar-system/comets/c-1995-o1-hale-bopp/
+
+Audio
+Afterglow, Divine, Freedom and Fate are procedural instrumentals created for this project. Third-party recordings and user-selected local tracks are not included in the public release. No third-party licenses are granted by this notice.
+
+Solar and Earth editions
+Solar System Atlas, ESSELANO / Quincy. and contributors. Based on the MIT source distributed by sanyanla/planet, revision de4588d4644b00824d241a974d97f3ccad3e5d74. See atlas.txt. The solar scene, archives, event data, quotations, source links, narrative essays and orbital utilities were adapted from integrations/solar-system-atlas. The oceans, climate and species pages use selected dossiers and science reading from src/data in the same repository. Astral Lab changes include a local asset loader and worker, a new sky and interactive parallax, illumination and camera changes, an observation guide, original text, biographies and a linked history index. The independent ocean viewer uses approximate paths and idealized pressure. Neither ocean nor space records provide live telemetry.
+The 16,611-item satellite catalog is a dated local snapshot of 24 September 2026, sourced via the above project. CelesTrak https://celestrak.org/ . Orbit propagation uses satellite.js. Snapshots and simulations are educational, not navigation data. Historical mission status, launch and source details may be revised.
+Solar System Scope / INOVE and NASA. Planet and ring textures, Moon and day/night/cloud maps via the above source tree. Reduced sizes and seam corrections.
+https://www.solarsystemscope.com/textures/
+https://creativecommons.org/licenses/by/4.0/
+Additional moon textures via the solar atlas. Texture details and transformations are illustrative. A rendered body can combine imagery, reconstructed regions and procedural material.
+For the new mission illustrations and photos see nasa-archive.txt. NASA, its centers and partner organizations have not endorsed this adaptation.
+Inter and IBM Plex Mono are bundled under the SIL Open Font License. See inter.txt and plex.txt. For third-party code see libraries.txt and fiber.txt.
+Japanese, German and Russian include local machine-assisted translations of English texts. Some scientific and archive terms are intentionally retained in their source language. Check the original citations for precise wording.
+
